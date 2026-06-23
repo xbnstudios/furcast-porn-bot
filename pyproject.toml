@@ -23,7 +23,7 @@ dependencies = [
     "python-dotenv ~= 1.2",
     "python-telegram-bot[job-queue] ~= 22.7",
     "ddate ~= 0.1.2",
-    "ujson ~= 5.10",
+    "ujson~=5.13",
 ]
 
 [project.urls]
